@@ -1,0 +1,24 @@
+/* ...existing code... */
+
+.login-options {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.login-options p {
+    padding-bottom: 20px;
+    color: var(--black-text);
+    font-weight: 500;
+}
+
+.subadmin-login-btn {
+    padding: 14px;
+    width: 100%;
+    text-align: center;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 15px;
+    color: var(--white-color);
+    background-color: var(--black-text);
+    transition: opacity 0.3s ease;
+}
